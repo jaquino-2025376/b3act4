@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titulo": "The Legend of Zelda: Tears of the Kingdom",
+    "precio": 850,
+    "stock": 10
+  },
+  {
+    "id": 2,
+    "titulo": "God of War Ragnarök",
+    "precio": 750,
+    "stock": 15
+  },
+  {
+    "id": 3,
+    "titulo": "Mario Kart 8 Deluxe",
+    "precio": 500,
+    "stock": 20
+  }
+]
