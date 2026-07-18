@@ -1,0 +1,20 @@
+[
+  {
+    "id": 101,
+    "nombre": "PlayStation 5",
+    "marca": "Sony",
+    "disponible": true
+  },
+  {
+    "id": 102,
+    "nombre": "Xbox Series X",
+    "marca": "Microsoft",
+    "disponible": true
+  },
+  {
+    "id": 103,
+    "nombre": "Nintendo Switch OLED",
+    "marca": "Nintendo",
+    "disponible": true
+  }
+]
